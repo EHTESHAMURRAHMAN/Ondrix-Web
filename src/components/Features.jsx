@@ -42,9 +42,9 @@ export default function Features() {
           <div>
             <span className="eyebrow">Features</span>
             <h2 className="h2">
-              Everything a wallet should be.
+              Everything you need.
               <br />
-              <em>Nothing it shouldn’t.</em>
+              <em>Nothing you don’t.</em>
             </h2>
           </div>
           <p className="lead">
