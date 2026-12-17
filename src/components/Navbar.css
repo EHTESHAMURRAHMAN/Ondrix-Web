@@ -1,0 +1,100 @@
+.nav {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  border-bottom: 1px solid transparent;
+  transition: background 0.3s, border-color 0.3s;
+}
+
+.nav-scrolled {
+  background: var(--nav-bg);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border-bottom-color: var(--line);
+}
+
+.nav-inner {
+  height: 76px;
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+.nav-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 21px;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+
+.nav-brand b { color: var(--accent-text); font-weight: 700; }
+
+.nav-links {
+  display: flex;
+  gap: 32px;
+  margin-left: auto;
+  font-size: 15px;
+  color: var(--muted);
+}
+
+.nav-links a:not(.btn) { transition: color 0.2s; }
+.nav-links a:not(.btn):hover { color: var(--text); }
+
+.nav-cta { height: 44px; padding: 0 20px; font-size: 14px; }
+
+.theme-toggle {
+  width: 44px;
+  height: 44px;
+  flex: none;
+  border-radius: 50%;
+  border: 1px solid var(--line-2);
+  background: transparent;
+  color: var(--text);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  margin-right: -24px;
+  transition: border-color 0.2s;
+}
+
+.theme-toggle:hover { border-color: var(--hover-line); }
+
+.nav-toggle,
+.nav-mobile-cta { display: none; }
+
+.nav-toggle {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  border: 1px solid var(--line-2);
+  background: transparent;
+  color: var(--text);
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+@media (max-width: 880px) {
+  .nav-cta { display: none; }
+  .theme-toggle { margin-left: auto; margin-right: -28px; }
+  .nav-toggle { display: inline-flex; }
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 76px;
+    left: 0;
+    right: 0;
+    flex-direction: column;
+    gap: 4px;
+    padding: 16px 5vw 28px;
+    background: var(--bg);
+    border-bottom: 1px solid var(--line);
+    font-size: 18px;
+  }
+  .nav-links.is-open { display: flex; }
+  .nav-links a:not(.btn) { padding: 12px 0; color: var(--text); }
+  .nav-mobile-cta { display: inline-flex; margin-top: 12px; }
+}

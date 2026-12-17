@@ -1,0 +1,33 @@
+.download { padding: 32px 0 128px; }
+
+.download-card {
+  position: relative;
+  overflow: hidden;
+  text-align: center;
+  padding: 96px 32px;
+  border-radius: 36px;
+  border: 1px solid rgba(0, 188, 136, 0.28);
+  background:
+    radial-gradient(600px 300px at 50% 0%, rgba(0, 188, 136, 0.18), transparent 70%),
+    var(--bg-2);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.download-mark { margin-bottom: 8px; }
+
+.download-card .lead { text-align: center; }
+
+.download-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 14px;
+  margin-top: 40px;
+}
+
+@media (max-width: 620px) {
+  .download { padding-bottom: 88px; }
+  .download-card { padding: 64px 22px; border-radius: 28px; }
+}
